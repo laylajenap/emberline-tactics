@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emberline Tactics — a turn-based tactics game</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header id="topbar">
+  <div class="brand"><span class="flame">◆</span> EMBERLINE <span class="brand-sub">TACTICS</span></div>
+  <div id="objective" class="objective"></div>
+  <div id="turn-badge" class="turn-badge"></div>
+  <button id="btn-sound" class="ghost" title="Toggle sound (M)">Sound on</button>
+  <button id="btn-help" class="ghost" title="How to play (H)">How to play</button>
+</header>
+
+<main id="layout">
+  <aside id="order-rail">
+    <h2>Turn order</h2>
+    <div id="order-list"></div>
+    <div class="rail-note">Heroes act in any order, then the raiders move. Tab cycles heroes.</div>
+  </aside>
+
+  <section id="board-wrap">
+    <canvas id="board" width="832" height="576"></canvas>
+    <div id="phase-strip"></div>
+  </section>
+
+  <aside id="panel">
+    <div id="unit-card"></div>
+    <div id="forecast-card"></div>
+    <div id="actions"></div>
+    <h2 class="log-title">Battle log</h2>
+    <ol id="log"></ol>
+  </aside>
+</main>
+
+<div id="overlay"></div>
+
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
